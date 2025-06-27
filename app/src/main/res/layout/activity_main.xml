@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Switch
+            android:id="@+id/switchTheme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"/>
+
+
+
+        <!-- Sozlamalar tugmasi -->
+
+
+        <!-- Natija oynasi -->
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:gravity="end"
+            android:textColor="@android:color/white"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Kiritish oynasi -->
+        <EditText
+            android:id="@+id/et_input"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="0"
+            android:textSize="32sp"
+            android:gravity="end"
+            android:textColor="@color/white"
+            android:inputType="none" />
+
+        <!-- Tugmalar grid -->
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true"
+            android:layout_marginTop="16dp">
+
+            <!-- Tugmalar — xohlagancha qo‘shishingiz mumkin -->
+            <!-- Namuna tugmalar: -->
+
+            <Button android:id="@+id/btn_mc" android:text="MC" style="@style/CalcButton" android:textAlignment="center" />
+            <Button android:id="@+id/btn_mr" android:text="MR" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_mplus" android:text="M+" style="@style/CalcButton" android:textAlignment="center" />
+            <Button android:id="@+id/btn_mminus" android:text="M-" style="@style/CalcButton" android:textAlignment="center" />
+            <Button android:id="@+id/btn_equals" android:text="=" style="@style/CalcButton" android:textAlignment="center"/>
+
+            <Button android:id="@+id/btn_clear" android:text="C" style="@style/CalcButton" android:textAlignment="center" />
+            <Button android:id="@+id/btn_divide" android:text="/" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_multiply" android:text="x" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_delete" android:text="⌫" style="@style/CalcButton" android:textAlignment="center" />
+
+
+            <Button android:id="@+id/btn_7" android:text="7" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_8" android:text="8" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_9" android:text="9" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_subtract" android:text="-" style="@style/CalcButton" android:textAlignment="center"/>
+
+            <Button android:id="@+id/btn_4" android:text="4" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_5" android:text="5" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_6" android:text="6" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_add" android:text="+" style="@style/CalcButton" android:textAlignment="center"/>
+
+            <Button android:id="@+id/btn_1" android:text="1" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_2" android:text="2" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_3" android:text="3" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_kvadrat" android:text="^2" style="@style/CalcButton" android:textAlignment="center"/>
+
+
+            <Button android:id="@+id/btn_0" android:text="0" style="@style/CalcButton" android:textAlignment="center" tools:ignore="HardcodedText" />
+            <Button android:id="@+id/btn_qavs1" android:text="(" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_qavs2" android:text=")" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_kub" android:text="^3" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_dot" android:text="." style="@style/CalcButton" android:textAlignment="center"/>
+
+            <!-- Ilmiy tugmalar -->
+            <Button android:id="@+id/btn_sin" android:text="sin" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_cos" android:text="cos" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_sqrt" android:text="√" style="@style/CalcButton" android:textAlignment="center"/>
+
+            <Button android:id="@+id/btn_ln" android:text="ln" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_tan" android:text="tan" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_log" android:text="log" style="@style/CalcButton" android:textAlignment="center"/>
+
+
+            <Button android:id="@+id/btn_power" style="@style/CalcButton" android:text="^" android:textAlignment="center" />
+            <Button android:id="@+id/btn_factorial" android:text="!" style="@style/CalcButton" android:textAlignment="center"/>
+
+            <Button android:id="@+id/btn_exp" android:text="e" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_pi" android:text="π" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_foiz" android:text="%" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_vergul" android:text="," style="@style/CalcButton" android:textAlignment="center"/>
+
+
+
+            <Button android:id="@+id/btn_avg" android:text="avg" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btn_yaxlitlash" android:text="rnd" style="@style/CalcButton" android:textAlignment="center"/>
+            <Button android:id="@+id/btnGeo" android:onClick="onClick" android:text="geo" style="@style/CalcButton" android:textAlignment="center"/>
+
+
+
+
+        </GridLayout>
+        <!-- Tarix tugmasi pastda va markazda joylashgan -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btn_history"
+                android:text="Tarix"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background"
+                android:textColor="@android:color/white"
+                android:padding="10dp"/>
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>
